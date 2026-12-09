@@ -2,6 +2,23 @@
   const PROJECTS = [
     // GIS MAPS (4)
     {
+      id: "allegheny-hydrology",
+      category: "gis-maps",
+      categoryLabel: "GIS MAPS",
+      meta: "HYDROLOGY & MUNICIPAL CHOROPLETH · PENNSYLVANIA",
+      title: "Allegheny County Municipalities & Hydrology",
+      summary:
+        "County-wide GIS map overlaying Allegheny County impervious surface percentages by municipality alongside major rivers, streams, and labeled municipal boundaries.",
+      highlights: [
+        "Symbolizes municipal impervious surface across four classed bins (≤13.29% to ≤66.28%).",
+        "Overlays detailed stream and river hydrology against named boroughs and townships.",
+        "Includes 0–8 Miles scale bar, north arrow, and Esri/HERE/OpenStreetMap basemap context."
+      ],
+      tags: ["Choropleth Mapping", "Hydrology", "Impervious Surface", "Municipal GIS"],
+      preview: "assets/previews/allegheny-hydrology.png",
+      pdf: "GIS Maps/Allegheny County, PA Municipalities and Hydrology.pdf"
+    },
+    {
       id: "chiricahua-monument",
       category: "gis-maps",
       categoryLabel: "GIS MAPS",
@@ -34,23 +51,6 @@
       tags: ["ArcGIS Pro", "1:70,000 Scale", "DEM & Contours", "Cartographic Design"],
       preview: "assets/previews/sierra-nevada-terrains.png",
       pdf: "GIS Maps/Sierra Nevada Terrains.pdf"
-    },
-    {
-      id: "allegheny-hydrology",
-      category: "gis-maps",
-      categoryLabel: "GIS MAPS",
-      meta: "HYDROLOGY & MUNICIPAL CHOROPLETH · PENNSYLVANIA",
-      title: "Allegheny County Municipalities & Hydrology",
-      summary:
-        "County-wide GIS map overlaying Allegheny County impervious surface percentages by municipality alongside major rivers, streams, and labeled municipal boundaries.",
-      highlights: [
-        "Symbolizes municipal impervious surface across four classed bins (≤13.29% to ≤66.28%).",
-        "Overlays detailed stream and river hydrology against named boroughs and townships.",
-        "Includes 0–8 Miles scale bar, north arrow, and Esri/HERE/OpenStreetMap basemap context."
-      ],
-      tags: ["Choropleth Mapping", "Hydrology", "Impervious Surface", "Municipal GIS"],
-      preview: "assets/previews/allegheny-hydrology.png",
-      pdf: "GIS Maps/Allegheny County, PA Municipalities and Hydrology.pdf"
     },
     {
       id: "virginia-education",
