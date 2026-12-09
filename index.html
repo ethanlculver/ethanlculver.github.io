@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethan Culver — GIS &amp; Geospatial Portfolio</title>
+  <meta
+    name="description"
+    content="Minimalist geospatial portfolio of Ethan Culver (Penn State B.S. Geography) featuring GIS cartography, remote sensing analysis, and spatial research reports."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ethan Culver Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">ETHAN CULVER</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <a href="#about">ABOUT ME</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <span class="nav-email">elculver@gmail.com</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title">Ethan Culver</h1>
+        <p class="eyebrow">GEOGRAPHER | GIS &amp; SPATIAL ANALYSIS</p>
+        <p class="hero-lead">
+          Penn State Geography graduate combining GIS, spatial statistics, mapping, data visualization,
+          and science communication to turn complex geographic data into clear insight.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary btn-sm">
+            Explore Work
+            <span aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>ABOUT ME</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative">
+            <p class="lead-paragraph">
+              I am a Geographic Information Science graduate from Penn State University
+              with academic training and applied experience across GIS, spatial data analysis,
+              remote sensing, science education, and digital content creation.
+            </p>
+            <p class="body-paragraph">
+              My work bridges quantitative geographic workflows—terrain modeling, demographic and
+              land-use mapping, multi-band satellite imagery, and spatial autocorrelation—with clear
+              written and visual communication aimed at applying geospatial knowledge to improve
+              communities.
+            </p>
+          </div>
+
+          <div class="about-timeline">
+            <div class="timeline-block">
+              <h3 class="sub-label">EDUCATION</h3>
+              <article class="timeline-item featured-edu">
+                <div class="item-top">
+                  <h4>Bachelor of Science in Geography</h4>
+                  <span class="year">2020</span>
+                </div>
+                <p class="org">The Pennsylvania State University &mdash; University Park, PA</p>
+                <p class="item-detail">Minor in Political Science</p>
+                <div class="cert-tags">
+                  <span>Geographic Information Science</span>
+                  <span>Global Environment Systems</span>
+                  <span>Climate &amp; Environmental Change</span>
+                  <span>Human Geography</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>SKILLS</h2>
+        </div>
+
+        <div class="skills-panel">
+          <ul class="skills-bullet-list">
+            <li>GIS</li>
+            <li>spatial data analysis</li>
+            <li>statistical analysis</li>
+            <li>geospatial data visualization</li>
+            <li>remote sensing</li>
+            <li>image analysis</li>
+            <li>terrain analysis</li>
+            <li>land use analysis</li>
+            <li>demographic analysis</li>
+            <li>cartography</li>
+            <li>ArcGIS Pro</li>
+            <li>ArcGIS Online</li>
+            <li>QGIS</li>
+            <li>SQL</li>
+            <li>R</li>
+            <li>Google Earth</li>
+            <li>Microsoft Office</li>
+            <li>research</li>
+            <li>physical geography</li>
+            <li>biogeography</li>
+            <li>climatology</li>
+            <li>human geography</li>
+            <li>political geography</li>
+            <li>Earth &amp; space science</li>
+            <li>AI applications</li>
+            <li>drone operation</li>
+            <li>writing</li>
+            <li>science communication</li>
+            <li>digital content creation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header projects-header">
+          <h2>PROJECTS</h2>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">
+              All <span class="count">11</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="gis-maps" role="tab" aria-selected="false">
+              GIS Maps <span class="count">4</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="remote-sensing" role="tab" aria-selected="false">
+              Remote Sensing <span class="count">3</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="research-analysis" role="tab" aria-selected="false">
+              Research &amp; Analysis <span class="count">4</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- GIS MAPS -->
+        <div class="project-subsection" id="gis-maps" data-category="gis-maps">
+          <div class="subsection-head">
+            <h3>GIS Maps</h3>
+          </div>
+          <div class="projects-grid grid-4" data-grid="gis-maps"></div>
+        </div>
+
+        <!-- REMOTE SENSING -->
+        <div class="project-subsection" id="remote-sensing" data-category="remote-sensing">
+          <div class="subsection-head">
+            <h3>Remote Sensing</h3>
+          </div>
+          <div class="projects-grid grid-3" data-grid="remote-sensing"></div>
+        </div>
+
+        <!-- RESEARCH & ANALYSIS -->
+        <div class="project-subsection" id="research-analysis" data-category="research-analysis">
+          <div class="subsection-head">
+            <h3>Research &amp; Analysis</h3>
+          </div>
+          <div class="projects-grid grid-4" data-grid="research-analysis"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DOCUMENT / PLATE MODAL -->
+  <div class="modal" id="project-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <div class="modal-topbar">
+        <div class="modal-meta">
+          <span class="modal-category" id="modal-category"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <div class="modal-controls">
+          <div class="view-switch" id="modal-view-switch" role="group" aria-label="Document view mode">
+            <button type="button" class="switch-btn is-active" data-view="preview">Preview</button>
+            <button type="button" class="switch-btn" data-view="pdf">PDF Reader</button>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" id="modal-open-pdf">
+            Open PDF &nearr;
+          </a>
+          <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+            &times;
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-stage">
+          <img src="" alt="" id="modal-img" />
+          <iframe src="about:blank" title="PDF Document Viewer" id="modal-iframe" hidden></iframe>
+        </div>
+
+        <aside class="modal-sidebar">
+          <div class="modal-block">
+            <p class="sub-label">SUMMARY</p>
+            <p class="modal-description" id="modal-desc"></p>
+          </div>
+          <div class="modal-block" id="modal-highlights-wrap">
+            <p class="sub-label">KEY DETAILS &amp; FINDINGS</p>
+            <ul class="modal-highlights" id="modal-highlights"></ul>
+          </div>
+          <div class="modal-block">
+            <p class="sub-label">METHODS &amp; TOOLS</p>
+            <ul class="tag-cloud" id="modal-tags"></ul>
+          </div>
+          <div class="modal-nav" id="modal-nav">
+            <button type="button" class="btn btn-ghost btn-sm" id="modal-prev">&larr; Previous</button>
+            <span class="modal-counter" id="modal-counter"></span>
+            <button type="button" class="btn btn-ghost btn-sm" id="modal-next">Next &rarr;</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
