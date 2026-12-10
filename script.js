@@ -386,9 +386,37 @@
     }
   }
 
+  function openDiplomaModal(title, src) {
+    isResumeMode = true;
+    modalCategory.textContent = "PENN STATE UNIVERSITY · CREDENTIAL";
+    modalTitle.textContent = title;
+    modalDesc.textContent = "Official Penn State University diploma / academic certificate.";
+    modalHighlightsWrap.hidden = true;
+    modalHighlights.innerHTML = "";
+    modalTags.innerHTML = "";
+    modalImg.src = src;
+    modalImg.alt = title;
+    modalImg.hidden = false;
+    modalIframe.hidden = true;
+    modalIframe.src = "about:blank";
+    modalOpenPdf.textContent = "Open Image ↗";
+    modalOpenPdf.href = src;
+
+    if (viewSwitch) viewSwitch.hidden = true;
+    if (modalNav) modalNav.hidden = true;
+    showModal();
+  }
+
   document.addEventListener("click", (event) => {
+    const diplomaTrigger = event.target.closest("[data-diploma-src]");
+    if (diplomaTrigger) {
+      openDiplomaModal(diplomaTrigger.dataset.diplomaTitle, diplomaTrigger.dataset.diplomaSrc);
+      return;
+    }
+
     const trigger = event.target.closest("[data-open-index]");
     if (trigger) {
+      modalOpenPdf.textContent = "Open PDF ↗";
       openProjectModal(Number(trigger.dataset.openIndex));
       return;
     }

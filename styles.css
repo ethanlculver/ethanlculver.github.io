@@ -328,8 +328,62 @@ button {
 }
 
 .projects-section {
-  border-bottom: 0;
   padding-bottom: clamp(1.6rem, 2.8vw, 2.2rem);
+}
+
+.other-work-section {
+  border-bottom: 0;
+  padding-bottom: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.other-work-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(220px, 320px);
+  gap: 1.35rem;
+  align-items: center;
+  padding: 1rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.other-work-info h3 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.other-work-info p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.other-work-actions {
+  margin-top: 0.75rem;
+}
+
+.other-work-cert {
+  display: block;
+  background: #e2e8f0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.35rem;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.other-work-cert:hover {
+  border-color: var(--blue);
+  transform: translateY(-1px);
+}
+
+.other-work-cert img {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
 }
 
 .section-header {
@@ -445,7 +499,59 @@ button {
   color: var(--charcoal-soft);
 }
 
-/* SKILLS */
+.diplomas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.diploma-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.28rem;
+  padding: 0.35rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 0.18s ease, transform 0.18s ease, background-color 0.18s ease;
+}
+
+.diploma-box:hover,
+.diploma-box:focus-visible {
+  border-color: var(--blue);
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+.diploma-box img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+}
+
+.diploma-box span {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  line-height: 1.25;
+  color: var(--charcoal-soft);
+  text-align: center;
+}
+
+/* SKILLS (exact resume list order with bullet separators) */
+.skills-inline-block {
+  margin-top: 1.35rem;
+  scroll-margin-top: 52px;
+}
+
+.skills-subhead {
+  margin-bottom: 0.75rem;
+}
+
 .skills-panel {
   padding: 0.95rem 1.15rem;
   background: var(--surface);
@@ -895,8 +1001,32 @@ button {
 
 @media (max-width: 900px) {
   .about-grid,
-  .grid-3 {
+  .grid-3,
+  .other-work-card {
     grid-template-columns: 1fr;
+  }
+
+  .about-narrative,
+  .about-timeline {
+    display: contents;
+  }
+
+  .about-narrative .lead-paragraph {
+    order: 1;
+    margin-bottom: 0;
+  }
+
+  .about-narrative .body-paragraph {
+    order: 2;
+  }
+
+  .about-timeline .timeline-block {
+    order: 3;
+  }
+
+  .about-narrative .skills-inline-block {
+    order: 4;
+    margin-top: 0.25rem;
   }
 
   .modal-body {
