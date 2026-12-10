@@ -563,23 +563,19 @@ button {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  row-gap: 0.28rem;
+  display: block;
 }
 
 .skills-bullet-list li {
-  display: inline-flex;
-  align-items: center;
+  display: inline;
   font-size: 0.85rem;
-  line-height: 1.45;
+  line-height: 1.65;
   color: var(--charcoal);
 }
 
 .skills-bullet-list li:not(:last-child)::after {
-  content: "\2022";
-  margin: 0 0.55rem;
+  content: " \2022 ";
+  margin: 0 0.35rem;
   color: var(--blue-bright);
 }
 
