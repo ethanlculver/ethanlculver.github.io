@@ -435,6 +435,27 @@ button {
   color: var(--text-secondary);
 }
 
+.org-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.85rem;
+}
+
+.org-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.58rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 2.5px solid var(--blue);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  line-height: 1.35;
+  color: var(--charcoal-soft);
+}
+
 .year {
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -1017,6 +1038,10 @@ button {
   }
 
   .about-narrative .body-paragraph {
+    order: 2;
+  }
+
+  .about-narrative .org-badges {
     order: 2;
   }
 
