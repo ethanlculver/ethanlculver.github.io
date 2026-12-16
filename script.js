@@ -78,7 +78,7 @@
       meta: "GEOG 362 LAB 1 · QGIS & CRS ANALYSIS · 2019",
       title: "NDVI Vegetation Index & Projection Distortion",
       summary:
-        "QGIS workflow visualizing 1-month NASA Terra/MODIS Normalized Difference Vegetation Index (July 2019) and GEBCO bathymetric coastlines across geographic and projected coordinate systems.",
+        "QGIS workflow visualizing 1-month NASA Terra/MODIS Normalized Difference Vegetation Index and GEBCO bathymetric coastlines across geographic and projected coordinate systems.",
       highlights: [
         "Processed NEO GeoTIFF vegetation index rasters (-0.1 to 0.9 Leaf Area Index scale) in QGIS.",
         "Compared spatial representation between EPSG:4326 (WGS 84 Geographic) and EPSG:32028 (NAD27 / Pennsylvania North Projected).",
@@ -129,7 +129,7 @@
       category: "research-analysis",
       categoryLabel: "RESEARCH & ANALYSIS",
       meta: "RESEARCH POSTER · PENN STATE GEOGRAPHY · 2019",
-      title: "Climate Change & April 2019 Jakarta Flooding Analysis",
+      title: "Jakarta Coastal Subsidence & Flood Modeling",
       summary:
         "Research poster combining MODIS-Aqua sea surface temperature deltas, multi-year DEM subsidence comparisons, Landsat 8 NIR water reflectance, and QGIS urban infrastructure risk evaluation.",
       highlights: [
@@ -146,7 +146,7 @@
       category: "research-analysis",
       categoryLabel: "RESEARCH & ANALYSIS",
       meta: "SPATIAL ANALYSIS & AUTOCORRELATION · MAY 2020",
-      title: "PA Fracking Sites & 2012–2016 Presidential Voter Shifts",
+      title: "PA Fracking Sites & Presidential Voter Shifts",
       summary:
         "Statewide GIS and spatial statistical investigation across all 67 Pennsylvania counties examining whether hydraulic fracking facility density correlated with county-level presidential vote shifts from 2012 to 2016.",
       highlights: [
@@ -165,7 +165,7 @@
       meta: "58-PAGE POLICY REPORT · GEOTECH 2019",
       title: "Marcellus Shale Hydraulic Fracking in Lycoming County, PA",
       summary:
-        "Comprehensive economic, environmental, and human health assessment prepared with GeoTech 2019 for Lycoming County Government and Pennsylvania Trout Unlimited.",
+        "Comprehensive economic, environmental, and human health assessment prepared for Lycoming County Government and Pennsylvania Trout Unlimited.",
       highlights: [
         "Evaluated boom-and-bust employment (peaking at ~1,899 direct jobs and $165M wages in 2014) and Act 13 impact fee returns (0.33% effective local tax rate).",
         "Assessed threats across five county watersheds (Pine, Larrys, Lycoming, Loyalsock, Muncy Creeks), 600+ violations (2009–2011), culvert barriers, and USGS groundwater tests.",
@@ -180,7 +180,7 @@
       category: "research-analysis",
       categoryLabel: "RESEARCH & ANALYSIS",
       meta: "22-PAGE RESEARCH PAPER · PENN STATE · 2019",
-      title: "Spatial Cognition Influences in Space Exploration & Travel",
+      title: "Spatial Cognition in Space Exploration",
       summary:
         "Interdisciplinary research paper examining how human spatial cognition and geographic reasoning shape astronomical discovery, planetary remote sensing, mission planning, and space exploration.",
       highlights: [
